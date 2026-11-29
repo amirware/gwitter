@@ -1,8 +1,8 @@
-name: taranomravan
+name: gwitter
 
 services:
   postgres:
-    image: pgvector/pgvector:0.8.7-pg19-trixie
+    image: pgvector/pgvector:0.8.7-pg17-trixie
     container_name: gwitter-postgres
     restart: unless-stopped
     environment:
