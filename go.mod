@@ -1,3 +1,3 @@
-module github.com/amiralicv/gwitter
+module github.com/amirware/gwitter
 
-go 1.27.4
+go 1.27.0
